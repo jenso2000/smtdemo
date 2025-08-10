@@ -1,0 +1,294 @@
+[
+  {
+    "carrier": "SBB Cargo International",
+    "type": "Rail Freight Operator",
+    "connector_url": "https://api.sbbcargo.ch/dataspace",
+    "resource_catalog": [
+      {
+        "resource_id": "res-rotterdam-duisburg-rail",
+        "segment": {
+          "origin": "Rotterdam",
+          "destination": "Duisburg",
+          "mode": "Rail",
+          "contractOffer": {
+            "contractId": "offer-rotterdam-duisburg-rail-001",
+            "negotiationEndpoint": "https://api.sbbcargo.ch/contracts/negotiate/rot-dui-rail"
+          }
+        }
+      },
+      {
+        "resource_id": "res-duisburg-cologne-rail",
+        "segment": {
+          "origin": "Duisburg",
+          "destination": "Cologne",
+          "mode": "Rail",
+          "contractOffer": {
+            "contractId": "offer-duisburg-cologne-rail-002",
+            "negotiationEndpoint": "https://api.sbbcargo.ch/contracts/negotiate/dui-col-rail"
+          }
+        }
+      },
+      {
+        "resource_id": "res-cologne-frankfurt-rail",
+        "segment": {
+          "origin": "Cologne",
+          "destination": "Frankfurt",
+          "mode": "Rail",
+          "contractOffer": {
+            "contractId": "offer-cologne-frankfurt-rail-003",
+            "negotiationEndpoint": "https://api.sbbcargo.ch/contracts/negotiate/col-fra-rail"
+          }
+        }
+      },
+      {
+        "resource_id": "res-frankfurt-nuremberg-rail",
+        "segment": {
+          "origin": "Frankfurt",
+          "destination": "Nuremberg",
+          "mode": "Rail",
+          "contractOffer": {
+            "contractId": "offer-frankfurt-nuremberg-rail-004",
+            "negotiationEndpoint": "https://api.sbbcargo.ch/contracts/negotiate/fra-nur-rail"
+          }
+        }
+      },
+      {
+        "resource_id": "res-cologne-nuremberg-rail",
+        "segment": {
+          "origin": "Cologne",
+          "destination": "Nuremberg",
+          "mode": "Rail",
+          "contractOffer": {
+            "contractId": "offer-cologne-nuremberg-rail-005",
+            "negotiationEndpoint": "https://api.sbbcargo.ch/contracts/negotiate/col-nur-rail"
+          }
+        }
+      },
+      {
+        "resource_id": "res-rotterdam-duisburg-barge",
+        "segment": {
+          "origin": "Rotterdam",
+          "destination": "Duisburg",
+          "mode": "Barge",
+          "contractOffer": {
+            "contractId": "offer-rotterdam-duisburg-barge-013",
+            "negotiationEndpoint": "https://api.sbbcargo.ch/contracts/negotiate/rot-dui-barge"
+          }
+        }
+      },
+      {
+        "resource_id": "res-rotterdam-venlo-rail",
+        "segment": {
+          "origin": "Rotterdam",
+          "destination": "Venlo",
+          "mode": "Rail",
+          "contractOffer": {
+            "contractId": "offer-rotterdam-venlo-rail-014",
+            "negotiationEndpoint": "https://api.sbbcargo.ch/contracts/negotiate/rot-ven-rail"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "carrier": "EuroTrans Logistics",
+    "type": "Road Transport Operator",
+    "connector_url": "https://connector.eurotrans.com/dataspace",
+    "resource_catalog": [
+      {
+        "resource_id": "res-rotterdam-duisburg-road",
+        "segment": {
+          "origin": "Rotterdam",
+          "destination": "Duisburg",
+          "mode": "Road",
+          "contractOffer": {
+            "contractId": "offer-rotterdam-duisburg-road-006",
+            "negotiationEndpoint": "https://connector.eurotrans.com/contracts/negotiate/rot-dui-road"
+          }
+        }
+      },
+      {
+        "resource_id": "res-rotterdam-venlo-road",
+        "segment": {
+          "origin": "Rotterdam",
+          "destination": "Venlo",
+          "mode": "Road",
+          "contractOffer": {
+            "contractId": "offer-rotterdam-venlo-road-007",
+            "negotiationEndpoint": "https://connector.eurotrans.com/contracts/negotiate/rot-ven-road"
+          }
+        }
+      },
+      {
+        "resource_id": "res-duisburg-cologne-road",
+        "segment": {
+          "origin": "Duisburg",
+          "destination": "Cologne",
+          "mode": "Road",
+          "contractOffer": {
+            "contractId": "offer-duisburg-cologne-road-008",
+            "negotiationEndpoint": "https://connector.eurotrans.com/contracts/negotiate/dui-col-road"
+          }
+        }
+      },
+      {
+        "resource_id": "res-venlo-cologne-road",
+        "segment": {
+          "origin": "Venlo",
+          "destination": "Cologne",
+          "mode": "Road",
+          "contractOffer": {
+            "contractId": "offer-venlo-cologne-road-009",
+            "negotiationEndpoint": "https://connector.eurotrans.com/contracts/negotiate/ven-col-road"
+          }
+        }
+      },
+      {
+        "resource_id": "res-cologne-frankfurt-road",
+        "segment": {
+          "origin": "Cologne",
+          "destination": "Frankfurt",
+          "mode": "Road",
+          "contractOffer": {
+            "contractId": "offer-cologne-frankfurt-road-010",
+            "negotiationEndpoint": "https://connector.eurotrans.com/contracts/negotiate/col-fra-road"
+          }
+        }
+      },
+      {
+        "resource_id": "res-frankfurt-nuremberg-road",
+        "segment": {
+          "origin": "Frankfurt",
+          "destination": "Nuremberg",
+          "mode": "Road",
+          "contractOffer": {
+            "contractId": "offer-frankfurt-nuremberg-road-011",
+            "negotiationEndpoint": "https://connector.eurotrans.com/contracts/negotiate/fra-nur-road"
+          }
+        }
+      },
+      {
+        "resource_id": "res-rotterdam-duisburg-rail",
+        "segment": {
+          "origin": "Rotterdam",
+          "destination": "Duisburg",
+          "mode": "Rail",
+          "contractOffer": {
+            "contractId": "offer-rotterdam-duisburg-rail-015",
+            "negotiationEndpoint": "https://connector.eurotrans.com/contracts/negotiate/rot-dui-rail"
+          }
+        }
+      },
+      {
+        "resource_id": "res-rotterdam-duisburg-barge",
+        "segment": {
+          "origin": "Rotterdam",
+          "destination": "Duisburg",
+          "mode": "Barge",
+          "contractOffer": {
+            "contractId": "offer-rotterdam-duisburg-barge-016",
+            "negotiationEndpoint": "https://connector.eurotrans.com/contracts/negotiate/rot-dui-barge"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "carrier": "RiverLog Barge Services",
+    "type": "Barge Operator",
+    "connector_url": "https://riverlog.com/dataspace",
+    "resource_catalog": [
+      {
+        "resource_id": "res-rotterdam-duisburg-barge",
+        "segment": {
+          "origin": "Rotterdam",
+          "destination": "Duisburg",
+          "mode": "Barge",
+          "contractOffer": {
+            "contractId": "offer-rotterdam-duisburg-barge-012",
+            "negotiationEndpoint": "https://riverlog.com/contracts/negotiate/rot-dui-barge"
+          }
+        }
+      },
+      {
+        "resource_id": "res-duisburg-cologne-barge",
+        "segment": {
+          "origin": "Duisburg",
+          "destination": "Cologne",
+          "mode": "Barge",
+          "contractOffer": {
+            "contractId": "offer-duisburg-cologne-barge-017",
+            "negotiationEndpoint": "https://riverlog.com/contracts/negotiate/dui-col-barge"
+          }
+        }
+      },
+      {
+        "resource_id": "res-cologne-frankfurt-barge",
+        "segment": {
+          "origin": "Cologne",
+          "destination": "Frankfurt",
+          "mode": "Barge",
+          "contractOffer": {
+            "contractId": "offer-cologne-frankfurt-barge-018",
+            "negotiationEndpoint": "https://riverlog.com/contracts/negotiate/col-fra-barge"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "carrier": "InterFreight Solutions",
+    "type": "Multimodal Operator",
+    "connector_url": "https://api.interfreight.com/dataspace",
+    "resource_catalog": [
+      {
+        "resource_id": "res-rotterdam-duisburg-rail",
+        "segment": {
+          "origin": "Rotterdam",
+          "destination": "Duisburg",
+          "mode": "Rail",
+          "contractOffer": {
+            "contractId": "offer-rotterdam-duisburg-rail-019",
+            "negotiationEndpoint": "https://api.interfreight.com/contracts/negotiate/rot-dui-rail"
+          }
+        }
+      },
+      {
+        "resource_id": "res-rotterdam-duisburg-road",
+        "segment": {
+          "origin": "Rotterdam",
+          "destination": "Duisburg",
+          "mode": "Road",
+          "contractOffer": {
+            "contractId": "offer-rotterdam-duisburg-road-020",
+            "negotiationEndpoint": "https://api.interfreight.com/contracts/negotiate/rot-dui-road"
+          }
+        }
+      },
+      {
+        "resource_id": "res-rotterdam-duisburg-barge",
+        "segment": {
+          "origin": "Rotterdam",
+          "destination": "Duisburg",
+          "mode": "Barge",
+          "contractOffer": {
+            "contractId": "offer-rotterdam-duisburg-barge-021",
+            "negotiationEndpoint": "https://api.interfreight.com/contracts/negotiate/rot-dui-barge"
+          }
+        }
+      },
+      {
+        "resource_id": "res-cologne-frankfurt-rail",
+        "segment": {
+          "origin": "Cologne",
+          "destination": "Frankfurt",
+          "mode": "Rail",
+          "contractOffer": {
+            "contractId": "offer-cologne-frankfurt-rail-022",
+            "negotiationEndpoint": "https://api.interfreight.com/contracts/negotiate/col-fra-rail"
+          }
+        }
+      }
+    ]
+  }
+]

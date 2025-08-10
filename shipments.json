@@ -1,0 +1,498 @@
+{
+  "2858894a": {
+    "origin": "Rotterdam",
+    "destination": "Nuremberg",
+    "cargo_type": "containers",
+    "goal": "cost",
+    "path": [
+      {
+        "mode": "barge",
+        "time": 36,
+        "cost": 600,
+        "co2": 50,
+        "from": "Rotterdam",
+        "to": "Duisburg"
+      },
+      {
+        "mode": "rail",
+        "time": 8,
+        "cost": 400,
+        "co2": 50,
+        "from": "Duisburg",
+        "to": "Cologne"
+      },
+      {
+        "mode": "rail",
+        "time": 16,
+        "cost": 1200,
+        "co2": 100,
+        "from": "Cologne",
+        "to": "Nuremberg"
+      }
+    ],
+    "backups": {
+      "0": "road",
+      "1": "road"
+    },
+    "status": "Planned",
+    "pickup_window": {
+      "start": "2025-06-10T08:00:00",
+      "end": "2025-06-10T18:00:00"
+    },
+    "delivery_window": {
+      "start": "2025-06-13T08:00:00",
+      "end": "2025-06-14T18:00:00"
+    },
+    "accepted_offers": {
+      "Rotterdam_Duisburg_barge": {
+        "carrier": "SBB Cargo International",
+        "pricing": 182.42,
+        "capacity": 7,
+        "schedules": [
+          {
+            "departure": "2025-06-10 20:55",
+            "arrival": "2025-06-13 20:55",
+            "pickup_window": "16:55 - 00:55",
+            "delivery_window": "16:55 - 00:55"
+          }
+        ],
+        "segment": {
+          "mode": "barge",
+          "time": 36,
+          "cost": 600,
+          "co2": 50,
+          "from": "Rotterdam",
+          "to": "Duisburg"
+        },
+        "contractId": "offer-rotterdam-duisburg-barge-013"
+      },
+      "Duisburg_Cologne_rail": {
+        "carrier": "SBB Cargo International",
+        "pricing": 79.49,
+        "capacity": 7,
+        "schedules": [
+          {
+            "departure": "2025-06-11 02:56",
+            "arrival": "2025-06-11 10:56",
+            "pickup_window": "22:56 - 06:56",
+            "delivery_window": "06:56 - 14:56"
+          },
+          {
+            "departure": "2025-06-12 05:56",
+            "arrival": "2025-06-12 13:56",
+            "pickup_window": "01:56 - 09:56",
+            "delivery_window": "09:56 - 17:56"
+          },
+          {
+            "departure": "2025-06-12 20:56",
+            "arrival": "2025-06-13 04:56",
+            "pickup_window": "16:56 - 00:56",
+            "delivery_window": "00:56 - 08:56"
+          }
+        ],
+        "segment": {
+          "mode": "rail",
+          "time": 8,
+          "cost": 400,
+          "co2": 50,
+          "from": "Duisburg",
+          "to": "Cologne"
+        },
+        "contractId": "offer-duisburg-cologne-rail-002"
+      },
+      "Cologne_Nuremberg_rail": {
+        "carrier": "SBB Cargo International",
+        "pricing": 387.53,
+        "capacity": 6,
+        "schedules": [
+          {
+            "departure": "2025-06-11 06:56",
+            "arrival": "2025-06-11 22:56",
+            "pickup_window": "02:56 - 10:56",
+            "delivery_window": "18:56 - 02:56"
+          },
+          {
+            "departure": "2025-06-12 05:56",
+            "arrival": "2025-06-12 21:56",
+            "pickup_window": "01:56 - 09:56",
+            "delivery_window": "17:56 - 01:56"
+          },
+          {
+            "departure": "2025-06-12 23:56",
+            "arrival": "2025-06-13 15:56",
+            "pickup_window": "19:56 - 03:56",
+            "delivery_window": "11:56 - 19:56"
+          }
+        ],
+        "segment": {
+          "mode": "rail",
+          "time": 16,
+          "cost": 1200,
+          "co2": 100,
+          "from": "Cologne",
+          "to": "Nuremberg"
+        },
+        "contractId": "offer-cologne-nuremberg-rail-005"
+      }
+    }
+  },
+  "5d431074": {
+    "origin": "Rotterdam",
+    "destination": "Nuremberg",
+    "cargo_type": "containers",
+    "goal": "cost",
+    "path": [
+      {
+        "mode": "barge",
+        "time": 36,
+        "cost": 600,
+        "co2": 50,
+        "from": "Rotterdam",
+        "to": "Duisburg"
+      },
+      {
+        "mode": "rail",
+        "time": 8,
+        "cost": 400,
+        "co2": 50,
+        "from": "Duisburg",
+        "to": "Cologne"
+      },
+      {
+        "mode": "rail",
+        "time": 16,
+        "cost": 1200,
+        "co2": 100,
+        "from": "Cologne",
+        "to": "Nuremberg"
+      }
+    ],
+    "backups": {
+      "0": "road",
+      "1": "road"
+    },
+    "status": "Planned",
+    "pickup_window": {
+      "start": "2025-06-11T08:00:00",
+      "end": "2025-06-11T18:00:00"
+    },
+    "delivery_window": {
+      "start": "2025-06-14T08:00:00",
+      "end": "2025-06-15T18:00:00"
+    },
+    "accepted_offers": {
+      "Rotterdam_Duisburg_barge": {
+        "carrier": "SBB Cargo International",
+        "pricing": 172.49,
+        "capacity": 6,
+        "schedules": [
+          {
+            "departure": "2025-06-12 02:37",
+            "arrival": "2025-06-15 02:37",
+            "pickup_window": "22:37 - 06:37",
+            "delivery_window": "22:37 - 06:37"
+          }
+        ],
+        "segment": {
+          "mode": "barge",
+          "time": 36,
+          "cost": 600,
+          "co2": 50,
+          "from": "Rotterdam",
+          "to": "Duisburg"
+        },
+        "contractId": "offer-rotterdam-duisburg-barge-013"
+      }
+    }
+  },
+  "30b9a60f": {
+    "origin": "Rotterdam",
+    "destination": "Nuremberg",
+    "cargo_type": "containers",
+    "goal": "cost",
+    "path": [
+      {
+        "mode": "barge",
+        "time": 36,
+        "cost": 600,
+        "co2": 50,
+        "from": "Rotterdam",
+        "to": "Duisburg"
+      },
+      {
+        "mode": "rail",
+        "time": 8,
+        "cost": 400,
+        "co2": 50,
+        "from": "Duisburg",
+        "to": "Cologne"
+      },
+      {
+        "mode": "rail",
+        "time": 16,
+        "cost": 1200,
+        "co2": 100,
+        "from": "Cologne",
+        "to": "Nuremberg"
+      }
+    ],
+    "backups": {
+      "0": "road",
+      "1": "road"
+    },
+    "status": "Planned",
+    "pickup_window": {
+      "start": "2025-06-11T08:00:00",
+      "end": "2025-06-11T18:00:00"
+    },
+    "delivery_window": {
+      "start": "2025-06-14T08:00:00",
+      "end": "2025-06-15T18:00:00"
+    },
+    "accepted_offers": {
+      "Rotterdam_Duisburg_barge": {
+        "carrier": "SBB Cargo International",
+        "pricing": 162.38,
+        "capacity": 6,
+        "schedules": [
+          {
+            "departure": "2025-06-11 19:13",
+            "arrival": "2025-06-14 19:13",
+            "pickup_window": "15:13 - 23:13",
+            "delivery_window": "15:13 - 23:13"
+          }
+        ],
+        "segment": {
+          "mode": "barge",
+          "time": 36,
+          "cost": 600,
+          "co2": 50,
+          "from": "Rotterdam",
+          "to": "Duisburg"
+        },
+        "contractId": "offer-rotterdam-duisburg-barge-013"
+      }
+    }
+  },
+  "5a7c5717": {
+    "origin": "Rotterdam",
+    "destination": "Nuremberg",
+    "cargo_type": "containers",
+    "goal": "cost",
+    "path": [
+      {
+        "mode": "barge",
+        "time": 36,
+        "cost": 600,
+        "co2": 50,
+        "from": "Rotterdam",
+        "to": "Duisburg"
+      },
+      {
+        "mode": "road",
+        "time": 6,
+        "cost": 500,
+        "co2": 70,
+        "from": "Duisburg",
+        "to": "Cologne"
+      },
+      {
+        "mode": "rail",
+        "time": 16,
+        "cost": 1200,
+        "co2": 100,
+        "from": "Cologne",
+        "to": "Nuremberg"
+      }
+    ],
+    "backups": {
+      "0": "rail",
+      "1": "rail"
+    },
+    "status": "Planned",
+    "pickup_window": {
+      "start": "2025-06-13T08:00:00",
+      "end": "2025-06-13T18:00:00"
+    },
+    "delivery_window": {
+      "start": "2025-06-16T08:00:00",
+      "end": "2025-06-17T18:00:00"
+    }
+  },
+  "dadfc54e": {
+    "origin": "Rotterdam",
+    "destination": "Cologne",
+    "cargo_type": "containers",
+    "goal": "cost",
+    "path": [
+      {
+        "mode": "barge",
+        "time": 36,
+        "cost": 600,
+        "co2": 50,
+        "from": "Rotterdam",
+        "to": "Duisburg"
+      },
+      {
+        "mode": "road",
+        "time": 6,
+        "cost": 500,
+        "co2": 70,
+        "from": "Duisburg",
+        "to": "Cologne"
+      }
+    ],
+    "backups": {
+      "0": "rail",
+      "1": "rail"
+    },
+    "status": "Planned",
+    "pickup_window": {
+      "start": "2025-06-26T08:00:00",
+      "end": "2025-06-26T18:00:00"
+    },
+    "delivery_window": {
+      "start": "2025-06-29T08:00:00",
+      "end": "2025-06-30T18:00:00"
+    }
+  },
+  "2b70fb15": {
+    "origin": "Rotterdam",
+    "destination": "Frankfurt",
+    "cargo_type": "containers",
+    "goal": "co2",
+    "path": [
+      {
+        "mode": "barge",
+        "time": 36,
+        "cost": 600,
+        "co2": 50,
+        "from": "Rotterdam",
+        "to": "Duisburg"
+      },
+      {
+        "mode": "rail",
+        "time": 8,
+        "cost": 400,
+        "co2": 50,
+        "from": "Duisburg",
+        "to": "Cologne"
+      },
+      {
+        "mode": "road",
+        "time": 8,
+        "cost": 900,
+        "co2": 80,
+        "from": "Cologne",
+        "to": "Frankfurt"
+      }
+    ],
+    "backups": {
+      "0": "road",
+      "1": "road",
+      "2": "rail"
+    },
+    "status": "Planned",
+    "pickup_window": {
+      "start": "2025-06-26T08:00:00",
+      "end": "2025-06-26T18:00:00"
+    },
+    "delivery_window": {
+      "start": "2025-06-29T08:00:00",
+      "end": "2025-06-30T18:00:00"
+    },
+    "accepted_offers": {
+      "Rotterdam_Duisburg_barge": {
+        "carrier": "InterFreight Solutions",
+        "pricing": 172.13,
+        "capacity": 9,
+        "schedules": [
+          {
+            "departure": "2025-06-27 08:32",
+            "arrival": "2025-06-30 08:32",
+            "pickup_window": "04:32 - 12:32",
+            "delivery_window": "04:32 - 12:32"
+          }
+        ],
+        "segment": {
+          "mode": "barge",
+          "time": 36,
+          "cost": 600,
+          "co2": 50,
+          "from": "Rotterdam",
+          "to": "Duisburg"
+        },
+        "contractId": "offer-rotterdam-duisburg-barge-021"
+      }
+    }
+  },
+  "c901c013": {
+    "origin": "Rotterdam",
+    "destination": "Nuremberg",
+    "cargo_type": "containers",
+    "goal": "cost",
+    "path": [
+      {
+        "mode": "barge",
+        "time": 36,
+        "cost": 600,
+        "co2": 50,
+        "from": "Rotterdam",
+        "to": "Duisburg"
+      },
+      {
+        "mode": "rail",
+        "time": 8,
+        "cost": 400,
+        "co2": 50,
+        "from": "Duisburg",
+        "to": "Cologne"
+      },
+      {
+        "mode": "rail",
+        "time": 16,
+        "cost": 1200,
+        "co2": 100,
+        "from": "Cologne",
+        "to": "Nuremberg"
+      }
+    ],
+    "backups": {
+      "0": "rail",
+      "1": "road"
+    },
+    "status": "Planned",
+    "pickup_window": {
+      "start": "2025-07-17T08:00:00",
+      "end": "2025-07-17T18:00:00"
+    },
+    "delivery_window": {
+      "start": "2025-07-20T08:00:00",
+      "end": "2025-07-21T18:00:00"
+    },
+    "accepted_offers": {
+      "Rotterdam_Duisburg_barge": {
+        "carrier": "EuroTrans Logistics",
+        "pricing": 154.7,
+        "capacity": 10,
+        "schedules": [
+          {
+            "departure": "2025-07-18 04:57",
+            "arrival": "2025-07-21 04:57",
+            "pickup_window": "00:57 - 08:57",
+            "delivery_window": "00:57 - 08:57"
+          }
+        ],
+        "segment": {
+          "mode": "barge",
+          "time": 36,
+          "cost": 600,
+          "co2": 50,
+          "from": "Rotterdam",
+          "to": "Duisburg"
+        },
+        "contractId": "offer-rotterdam-duisburg-barge-016"
+      }
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "contracts": [
+    {
+      "carrier": "SBB Cargo International",
+      "segment": {
+        "origin": "Cologne",
+        "destination": "Nuremberg",
+        "mode": "rail"
+      },
+      "contractId": "offer-cologne-nuremberg-rail-005",
+      "status": "accepted",
+      "timestamp": "2025-06-10T10:36:37.496975"
+    },
+    {
+      "carrier": "EuroTrans Logistics",
+      "segment": {
+        "origin": "Rotterdam",
+        "destination": "Duisburg",
+        "mode": "barge"
+      },
+      "contractId": "offer-rotterdam-duisburg-barge-016",
+      "status": "accepted",
+      "timestamp": "2025-06-10T13:12:15.271930"
+    },
+    {
+      "carrier": "InterFreight Solutions",
+      "segment": {
+        "origin": "Rotterdam",
+        "destination": "Duisburg",
+        "mode": "barge"
+      },
+      "contractId": "offer-rotterdam-duisburg-barge-021",
+      "status": "accepted",
+      "timestamp": "2025-06-12T13:00:43.546648"
+    },
+    {
+      "carrier": "RiverLog Barge Services",
+      "segment": {
+        "origin": "Rotterdam",
+        "destination": "Duisburg",
+        "mode": "barge"
+      },
+      "contractId": "offer-rotterdam-duisburg-barge-012",
+      "status": "accepted",
+      "timestamp": "2025-06-25T15:32:14.019095"
+    },
+    {
+      "carrier": "SBB Cargo International",
+      "segment": {
+        "origin": "Rotterdam",
+        "destination": "Duisburg",
+        "mode": "barge"
+      },
+      "contractId": "offer-rotterdam-duisburg-barge-013",
+      "status": "accepted",
+      "timestamp": "2025-07-16T13:56:40.550459"
+    }
+  ]
+}
